@@ -1,6 +1,6 @@
 > Autorply edition, modified by Autorply from the original MIT-licensed package. See LICENSE and LICENSE.robot-heads.
 
-# @chatwoot/captain-avatar
+# @autorply/captain-avatar
 
 An animated 3D avatar of Chatwoot's Captain. Its LED-matrix face and the light on its headset mic show what the agent is doing: thinking, searching, listening, speaking and more.
 
