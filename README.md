@@ -2,14 +2,14 @@
 
 # @autorply/captain-avatar
 
-An animated 3D avatar of Chatwoot's Captain. Its LED-matrix face and the light on its headset mic show what the agent is doing: thinking, searching, listening, speaking and more.
+An animated 3D avatar of autorply's Captain. Its LED-matrix face and the light on its headset mic show what the agent is doing: thinking, searching, listening, speaking and more.
 
 It renders with WebGL2 and has no runtime dependencies. You can use it from plain TypeScript or as a Vue 3 component.
 
 ## Install
 
 ```bash
-npm install @chatwoot/captain-avatar
+npm install @autorply/captain-avatar
 ```
 
 Vue is an optional peer dependency. You need Vue 3.3 or later only if you use the component.
@@ -19,7 +19,7 @@ Vue is an optional peer dependency. You need Vue 3.3 or later only if you use th
 ### Plain TypeScript
 
 ```ts
-import { createCaptainAvatar, thinking, speaking } from '@chatwoot/captain-avatar';
+import { createCaptainAvatar, thinking, speaking } from '@autorply/captain-avatar';
 
 const avatar = createCaptainAvatar(document.querySelector('#captain')!, {
   states: [thinking, speaking],
@@ -38,8 +38,8 @@ avatar.destroy();
 ```vue
 <script setup>
 import { ref } from 'vue';
-import { CaptainAvatar } from '@chatwoot/captain-avatar/vue';
-import { thinking, speaking } from '@chatwoot/captain-avatar';
+import { CaptainAvatar } from '@autorply/captain-avatar/vue';
+import { thinking, speaking } from '@autorply/captain-avatar';
 
 const states = [thinking, speaking];
 const status = ref('thinking');
@@ -109,7 +109,7 @@ Below 64 px, the avatar draws low detail on its own. It drops the grain and the 
 The four themes are `classic`, `midnight`, `snow` and `grape`. Each is an exported object:
 
 ```ts
-import { createCaptainAvatar, midnight } from '@chatwoot/captain-avatar';
+import { createCaptainAvatar, midnight } from '@autorply/captain-avatar';
 
 createCaptainAvatar(el, { theme: midnight });
 ```
@@ -176,7 +176,7 @@ Bundlers split a dynamic `import()` into its own chunk. Load the avatar that way
 import { defineAsyncComponent } from 'vue';
 
 const CaptainAvatar = defineAsyncComponent(() =>
-  import('@chatwoot/captain-avatar/vue').then((m) => m.CaptainAvatar),
+  import('@autorply/captain-avatar/vue').then((m) => m.CaptainAvatar),
 );
 ```
 
